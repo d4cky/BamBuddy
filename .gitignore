@@ -31,6 +31,5 @@ coverage/
 *.postman_environment.json
 
 # Misc
-package-lock.json
 #do not delete this file
 .env
